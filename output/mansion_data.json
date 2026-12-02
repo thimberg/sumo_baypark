@@ -1071,6 +1071,34 @@
         "price": "6990万円",
         "orientation": "南",
         "fetchedAt": "2026-11-28T21:57:39.746Z"
+      },
+      {
+        "layout": "2LDK",
+        "area": "71.81平米",
+        "price": "26万円",
+        "orientation": "南",
+        "fetchedAt": "2026-12-02T12:04:25.354Z"
+      },
+      {
+        "layout": "2LDK",
+        "area": "71.81平米",
+        "price": "26万円",
+        "orientation": "南",
+        "fetchedAt": "2026-12-02T12:04:25.355Z"
+      },
+      {
+        "layout": "2LDK",
+        "area": "71.81平米",
+        "price": "26万円",
+        "orientation": "南",
+        "fetchedAt": "2026-12-02T12:04:25.355Z"
+      },
+      {
+        "layout": "2LDK",
+        "area": "71.81平米",
+        "price": "26万円",
+        "orientation": "南",
+        "fetchedAt": "2026-12-02T12:04:25.355Z"
       }
     ]
   },
