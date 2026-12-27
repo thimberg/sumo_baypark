@@ -1197,6 +1197,20 @@
         "price": "7480万円",
         "orientation": "東",
         "fetchedAt": "2026-12-26T19:49:59.784Z"
+      },
+      {
+        "layout": "3LDK",
+        "area": "76.52平米（23.14坪）（壁芯）",
+        "price": "6580万円",
+        "orientation": "西",
+        "fetchedAt": "2026-12-27T21:44:02.910Z"
+      },
+      {
+        "layout": "3LDK",
+        "area": "83.41平米（壁芯）",
+        "price": "7480万円",
+        "orientation": "東",
+        "fetchedAt": "2026-12-27T21:44:02.911Z"
       }
     ]
   },
